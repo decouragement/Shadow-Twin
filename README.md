@@ -1,6 +1,5 @@
 # Shadow Twin
 
-A 2D puzzle game built with C# and Windows Forms.
 
 ## Features
 
